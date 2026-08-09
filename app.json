@@ -1,17 +1,19 @@
 {
   "expo": {
-    "name": "trainer-app",
+    "name": "FitCoach",
     "slug": "trainer-app",
+    "scheme": "fitcoach",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0E1015",
     "ios": {
       "supportsTablet": true
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#0E1015",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
@@ -20,6 +22,20 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "ให้แอปเข้าถึงรูปภาพ เพื่อแนบรูปหน้าจอเครื่องชั่งเข้ากับบันทึกการชั่ง",
+          "cameraPermission": "ให้แอปใช้กล้อง เพื่อถ่ายรูปหน้าจอเครื่องชั่งเข้ากับบันทึกการชั่ง"
+        }
+      ],
+      "expo-localization"
+    ],
+    "experiments": {
+      "typedRoutes": true
     }
   }
 }
